@@ -1,0 +1,20 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+vert/
+
+# Database
+*.sqlite3
+
+# Migrations
+*/migrations/
+
+# Build
+build/
+dist/
+
+# OS
+.DS_Store
